@@ -1,0 +1,656 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Better Way To Save &amp; Invest Online - PiggyVest</title>
+    <link
+      rel="icon"
+      href="https://storage.googleapis.com/piggyvestwebsite/piggywebsite2020/piggyvests_p_42275fc5ec/piggyvests_p_42275fc5ec.png"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <header class="navbar">
+      <div class="nav-inner">
+        <a href="#" class="nav-logo" aria-label="PiggyVest Home">
+          <img
+            src="https://storage.googleapis.com/piggyvestwebsite/piggywebsite2020/logo_08e6965627/logo_08e6965627.svg"
+            alt="PiggyVest Logo"
+          />
+        </a>
+
+        <button
+          class="menu-btn"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="menu">
+          <ul class="nav-list">
+            <li><a href="#savings">Save</a></li>
+            <li><a href="#invest">Invest</a></li>
+            <li><a href="#stories">Stories</a></li>
+            <li><a href="#faqs">FAQs</a></li>
+            <li><a href="#resources">Resources</a></li>
+          </ul>
+
+          <div class="nav-buttons">
+            
+            <a href="#" class="create">Create free account</a>
+            <a href="#" class="sign">Sign in</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO SECTION -->
+      <section class="hero">
+        <div class="hero-left">
+          <h1>
+            The Better Way
+            <img
+              src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDYiIGhlaWdodD0iNDYiIHZpZXdCb3g9IjAgMCA0NiA0NiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTQ2IDIyLjk4NjNDNDUuOTc1OCAxOS4zMzAyIDQzLjExMTQgMTYuMzU2IDM5LjUwMzggMTYuMTYyMUM0MC42NzAzIDE0Ljg2MzIgNDEuMjU5OSAxMy4yMjUgNDEuMjU5OSAxMS41ODJDNDEuMjQyMiA5Ljg0MDQxIDQwLjU5MTEgOC4wNjMyOSAzOS4yNTUgNi43MjcyMUMzNi42NTIzIDQuMTU4NDcgMzIuNTI0NiA0LjA4MDkyIDI5LjgzNjMgNi40OTYxOUMyOS43NDI2IDQuNzUyOTkgMjkuMDAxIDMuMTc3ODIgMjcuODM5NCAyLjAxNDYxQzI2LjU5NTUgMC43OTQ4NTggMjQuODc4MSAwIDIyLjk4NzkgMEMxOS4zMzE5IDAuMDI0MjMzNSAxNi4zNTc2IDIuODg4NjMgMTYuMTYzNyA2LjQ5NjE5QzE0Ljg2NDggNS4zMjk3NSAxMy4yMjY2IDQuNzQwMDcgMTEuNTgzNiA0Ljc0MDA3QzkuODQyMDQgNC43NTc4NCA4LjA2NDkxIDUuNDA4OTEgNi43MjcyMiA2Ljc0NDk5QzQuMTU4NDcgOS4zNDc2NiA0LjA4MDkzIDEzLjQ3NTQgNi40OTYyIDE2LjE2MzdDMi44ODg2NCAxNi4zNTc2IDAuMDI0MjMzNSAxOS4zMzAyIDAgMjIuOTg3OUMwIDI0Ljg3ODEgMC43OTY0NjkgMjYuNTk1NCAyLjAxNDYxIDI3LjgzOTRDMy4xNzYyIDI5LjAwMSA0Ljc1MzAxIDI5Ljc0MjYgNi40OTYyIDI5LjgzNjNDNC4wODI1NSAzMi41MjQ2IDQuMTU4NDcgMzYuNjUyMyA2LjcyNzIyIDM5LjI1NUM4LjA2NDkxIDQwLjU5MjcgOS44NDA0MiA0MS4yNDM4IDExLjU4MiA0MS4yNTk5QzEzLjIyNSA0MS4yNTk5IDE0Ljg2MzIgNDAuNjY4NiAxNi4xNjIxIDM5LjUwMzhDMTYuMzU2IDQzLjExMTQgMTkuMzI4NiA0NS45NzU4IDIyLjk4NjMgNDZDMjQuODc2NSA0NiAyNi41OTM4IDQ1LjIwMzUgMjcuODM3OCA0My45ODU0QzI4Ljk5OTQgNDIuODIzOCAyOS43NDEgNDEuMjQ3IDI5LjgzNDcgMzkuNTAzOEMzMi41MjMgNDEuOTE5MSAzNi42NTA3IDQxLjg0MTUgMzkuMjUzNCAzOS4yNzI4QzQwLjU5MTEgMzcuOTM1MSA0MS4yNDIyIDM2LjE1OTYgNDEuMjU4MyAzNC40MThDNDEuMjU4MyAzMi43NzUgNDAuNjY3IDMxLjEzNjggMzkuNTAyMiAyOS44Mzc5QzQxLjI0NTQgMjkuNzQ0MiA0Mi44MjIyIDI5LjAwMjYgNDMuOTgzOCAyNy44NDFDNDUuMjAzNSAyNi41OTcxIDQ1Ljk5ODQgMjQuODc5NyA0NS45OTg0IDIyLjk4OTVMNDYgMjIuOTg2M1oiIGZpbGw9IiNFQTQxN0QiLz4KPC9zdmc+Cg=="
+              alt=""
+              class="flower-hero"
+            />
+            to Save &amp; Invest
+          </h1>
+        </div>
+
+        <div class="hero-right">
+          <p class="hero-info">
+            PiggyVest helps over 6 million customers achieve their financial
+            goals by helping them save and invest with ease.
+          </p>
+          <div class="buttons">
+            <a href="#" class="btn iphone">
+              <img
+                src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzgiIGhlaWdodD0iNDYiIHZpZXdCb3g9IjAgMCAzOCA0NiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTI1LjUwOTkgNy4zNzU1NUMyNy4wNjU5IDUuNDA1MjUgMjguMTM5MSAyLjcyMDA2IDI3LjgzNzQgMEMyNS41ODMyIDAuMTA0NjE4IDIyLjc2NDQgMS41Nzc5OCAyMS4xMzk1IDMuNTA0NjlDMTkuNzA0MiA1LjIwNDczIDE4LjQxNTUgNy45OTAxNyAxOC43NTE3IDEwLjYwNTZDMjEuMjg2IDEwLjc5NzQgMjMuODg1IDkuMzE1MzMgMjUuNTA5OSA3LjM3NTU1WiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZD0iTTMxLjIxNjUgMjQuNDYzMkMzMS4xNjA1IDE4LjY1MjYgMzUuOTE4OSAxNS44MjM2IDM2LjEzODcgMTUuNjkyOEMzMy40NDQ5IDExLjcxNzMgMjkuMjY4NCAxMS4xNzY4IDI3Ljc5ODYgMTEuMTMzMkMyNC4yOTQ1IDEwLjc2MjcgMjAuODkzOCAxMy4yNjA0IDE5LjEwOTQgMTMuMjYwNEMxNy4yODYzIDEzLjI2MDQgMTQuNTMyMSAxMS4xNzI0IDExLjU3MTEgMTEuMjMzNUM3Ljc1MjMgMTEuMjk0NSA0LjE4MzUzIDEzLjUzMDcgMi4yMjY3NCAxNi45OTYxQy0xLjgwNzUyIDI0LjA3MDkgMS4yMDA5MyAzNC40NjI5IDUuMDcxNDEgNDAuMTgyQzcuMDEwOTYgNDIuOTgwNiA5LjI2OTQ2IDQ2LjExMDQgMTIuMjMwNSA0NS45OTdDMTUuMTI2OSA0NS44NzUgMTYuMjA4NyA0NC4xMzEzIDE5LjcwNDIgNDQuMTMxM0MyMy4xNjk2IDQ0LjEzMTMgMjQuMTg2OCA0NS45OTcgMjcuMjA4MSA0NS45MjczQzMwLjMxNTcgNDUuODc1IDMyLjI3MjUgNDMuMTE1NyAzNC4xMzg4IDQwLjI4NjZDMzYuMzgwMSAzNy4wNzg0IDM3LjI3NjYgMzMuOTE4IDM3LjMxMSAzMy43NTY4QzM3LjIzNzggMzMuNzMwNiAzMS4yNzY5IDMxLjQyOSAzMS4yMTY1IDI0LjQ2MzJaIiBmaWxsPSJ3aGl0ZSIvPgo8L3N2Zz4K"
+                alt="Apple logo"
+                width="18"
+              />
+              Get on iPhone
+            </a>  
+
+            <a href="#" class="btn android">
+              <img
+                src="https://storage.googleapis.com/piggyvestwebsite/piggywebsite2020/google_icon_9867fc9be6/google_icon_9867fc9be6.svg"
+                alt="Google Play logo"
+                width="20"
+              />
+              Get on Android
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- HERO IMAGE + FLOATING CARDS -->
+      <section class="section-2">
+        <img
+          src="https://www.piggyvest.com/_next/static/images/headerBGhome-9c6bf21c25fa09992d4dffc8395557b0.avif"
+          alt="Happy PiggyVest customer"
+          class="big-photo"
+        />
+        <img
+          src="https://www.piggyvest.com/_next/static/images/cardOne-0d5bf39a8b3858c9b34b63de95ebc501.png"
+          alt="Safelock card"
+          class="absolute-1"
+        />
+        <img
+          src="https://www.piggyvest.com/_next/static/images/cardTwo-0e3c5d0fff861b86c3beef74d3c312e8.png"
+          alt="Target Savings card"
+          class="absolute-2"
+        />
+        <img
+          src="https://www.piggyvest.com/_next/static/images/CardThree-5db989b5b11e2dec7f5f7a935a450fba.png"
+          alt="Flex Naira card"
+          class="absolute-3"
+        />
+      </section>
+
+      <!-- SECURITY SECTION -->
+      <section class="security-section">
+        <div class="security-icon">
+          <svg
+            class="flower"
+            viewBox="0 0 115 115"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M115 57.4658C114.94 48.3255 107.778 40.89 98.7595 40.4053C101.676 37.158 103.15 33.0625 103.15 28.955C103.105 24.601 101.478 20.1582 98.1375 16.818C91.6308 10.3962 81.3115 10.2023 74.5908 16.2405C74.3565 11.8825 72.5025 7.94455 69.5985 5.03653C66.4888 1.98715 62.1953 0 57.4698 0C48.3298 0.0605838 40.894 7.22158 40.4093 16.2405C37.162 13.3244 33.0665 11.8502 28.959 11.8502C24.6051 11.8946 20.1623 13.5223 16.8181 16.8625C10.3962 23.3692 10.2023 33.6885 16.2405 40.4093C7.2216 40.894 0.0605838 48.3255 0 57.4698C0 62.1953 1.99117 66.4885 5.03653 69.5985C7.9405 72.5025 11.8825 74.3565 16.2405 74.5908C10.2064 81.3115 10.3962 91.6308 16.8181 98.1375C20.1623 101.482 24.6011 103.109 28.955 103.15C33.0625 103.15 37.158 101.671 40.4053 98.7595C40.89 107.778 48.3215 114.94 57.4658 115C62.1913 115 66.4845 113.009 69.5945 109.963C72.4985 107.059 74.3525 103.117 74.5868 98.7595C81.3075 104.798 91.6268 104.604 98.1335 98.182C101.478 94.8378 103.105 90.399 103.146 86.045C103.146 81.9375 101.667 77.842 98.7555 74.5948C107.774 74.1105 114.935 66.6785 114.996 57.5343L115 57.4658Z"
+              fill="#FFFFFF"
+            />
+          </svg>
+          <svg
+            class="lock"
+            viewBox="0 0 24 24"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <rect
+              x="4"
+              y="10"
+              width="16"
+              height="11"
+              rx="3"
+              fill="#122231"
+            />
+            <path
+              d="M8 10V7C8 4.79086 9.79086 3 12 3C14.2091 3 16 4.79086 16 7V10"
+              stroke="#122231"
+              stroke-width="2.4"
+              stroke-linecap="round"
+            />
+            <circle cx="12" cy="15.5" r="1.5" fill="#FFFFFF" />
+          </svg>
+        </div>
+
+        <div class="security-text">
+          <h2>Your security is our priority</h2>
+          <p>
+            PiggyVest uses the highest level of Internet Security and it is
+            secured by 256 bits SSL security encryption to ensure that your
+            information is completely protected from fraud.
+          </p>
+        </div>
+
+        <a href="#" class="security-button">
+          <span>More on our security measures</span>
+          <span class="arrow">&rsaquo;</span>
+        </a>
+      </section>
+
+      <!-- SAVINGS SECTION -->
+<section class="savings-section" id="savings">
+  <div class="savings-container">
+    <div class="savings-heading">
+      <span class="section-label">Why Piggyvest?</span>
+      <h1>Many ways to build your savings</h1>
+      <p>
+        Earn 12%–20% interest per annum when you save with any of these Piggyvest plans.
+      </p>
+    </div>
+
+    <div class="savings-grid">
+      <!-- 1. Automated Savings -->
+      <div class="savings-card automated-card">
+        <div class="card-top-icon" style="color: #0d60d8;">&#9673;</div>
+        <h2>Automated Savings</h2>
+        <p>
+          Build a dedicated savings faster on your terms, automatically or manually.
+        </p>
+        <a href="#" class="learn-more">Learn more <span>&rsaquo;</span></a>
+
+        <div class="auto-visual">
+          <img src="assets/imgi_36_PB_MD_Oct_25_932caf9b0c.jpeg" alt="Automated Savings preview" class="auto-img" />
+        </div>
+      </div>
+
+      <!-- 2. Fixed Savings -->
+      <div class="savings-card">
+        <div class="card-top-icon" style="color: #2295f2;">&#128274;</div>
+        <h2>Fixed Savings</h2>
+        <p>
+          Lock money away for a fixed duration without having access to it until maturity.
+        </p>
+        <a href="#" class="learn-more">Learn more <span>&rsaquo;</span></a>
+
+        <div class="phone-frame phone-blue">
+          <div class="phone-bar">
+            <span class="phone-nav-btn">&lsaquo;</span>
+            <span class="phone-screen-title">Safelock</span>
+            <span class="phone-nav-btn">i</span>
+          </div>
+          <span class="phone-rate-chip">15% per annum</span>
+          <span class="phone-sub-label">Safelock Balance</span>
+          <strong class="phone-balance">&#8358;1,502,200.58</strong>
+          <div class="phone-account-pill">PocketApp: 7323951817</div>
+        </div>
+      </div>
+
+      <!-- 3. Goal-oriented Savings -->
+      <div class="savings-card">
+        <div class="card-top-icon" style="color: #10b259;">&#127919;</div>
+        <h2>Goal-oriented Savings</h2>
+        <p>
+          Save towards multiple goals on your own or with a group.
+        </p>
+        <a href="#" class="learn-more">Learn more <span>&rsaquo;</span></a>
+
+        <div class="phone-frame phone-green">
+          <div class="phone-bar">
+            <span class="phone-nav-btn">&lsaquo;</span>
+            <span class="phone-screen-title">Target Savings</span>
+            <span class="phone-nav-btn">i</span>
+          </div>
+          <span class="phone-rate-chip">15% per annum</span>
+          <span class="phone-sub-label">Target Balance</span>
+          <strong class="phone-balance">&#8358;928,500.00</strong>
+          <div class="phone-account-pill">PocketApp: 7323951817</div>
+        </div>
+      </div>
+
+      <!-- 4. Emergency / Flex Naira -->
+      <div class="savings-card">
+        <div class="card-top-icon" style="color: #e5288e;">&#128181;</div>
+        <h2>Emergency Savings</h2>
+        <p>
+          Save, transfer, manage, organise, and withdraw your money at any time.
+        </p>
+        <a href="#" class="learn-more">Learn more <span>&rsaquo;</span></a>
+
+        <div class="phone-frame phone-pink">
+          <div class="phone-bar">
+            <span class="phone-nav-btn">&lsaquo;</span>
+            <span class="phone-screen-title">Flex Naira</span>
+            <span class="phone-nav-btn">i</span>
+          </div>
+          <span class="phone-rate-chip">12% per annum</span>
+          <span class="phone-sub-label">Flex Naira Balance</span>
+          <strong class="phone-balance">&#8358;720,842.31</strong>
+          <div class="phone-account-pill">PocketApp: 7323951817</div>
+        </div>
+      </div>
+
+      <!-- 5. Dollar Savings -->
+      <div class="savings-card">
+        <div class="card-top-icon" style="color: #0c1825;">&#128178;</div>
+        <h2>Dollar Savings</h2>
+        <p>
+          Save and grow your money in Dollars.
+        </p>
+        <a href="#" class="learn-more">Learn more <span>&rsaquo;</span></a>
+
+        <div class="phone-frame phone-navy">
+          <div class="phone-bar">
+            <span class="phone-nav-btn">&lsaquo;</span>
+            <span class="phone-screen-title">Flex Dollar</span>
+            <span class="phone-nav-btn">i</span>
+          </div>
+          <span class="phone-rate-chip">6% per annum</span>
+          <span class="phone-sub-label">Flex Dollar Balance</span>
+          <strong class="phone-balance">$4,291.42</strong>
+          <div class="phone-account-pill">PocketApp: 7323951817</div>
+        </div>
+      </div>
+
+      <!-- 6. Rent Savings -->
+      <div class="savings-card">
+        <div class="card-top-icon" style="color: #ff783c;">&#127968;</div>
+        <h2>Rent Savings</h2>
+        <p>
+          Plan for your rent and household expenses
+        </p>
+        <a href="#" class="learn-more">Learn more <span>&rsaquo;</span></a>
+
+        <div class="phone-frame phone-orange">
+          <div class="phone-bar">
+            <span class="phone-nav-btn">&lsaquo;</span>
+            <span class="phone-screen-title">HouseMoney</span>
+            <span class="phone-nav-btn">&#9881;</span>
+          </div>
+          <span class="phone-rate-chip">15% per annum</span>
+          <span class="phone-sub-label">HouseMoney Balance</span>
+          <strong class="phone-balance">&#8358;650,000.00</strong>
+          <div class="phone-account-pill">PocketApp: 7323951817</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="interest-button-container">
+      <a href="#" class="interest-button">
+        View Interest Rates <span class="btn-circle-arrow">+</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+      <!-- INVESTIFY SECTION -->
+<section class="investify-section" id="invest">
+  <div class="container">
+    <div class="investify-header">
+      <span class="investify-badge">
+        <span class="badge-trend">&#8599;</span>
+        Investify
+      </span>
+
+      <h2 class="investify-title">
+        Start investing
+        <span class="title-chart-pill" aria-hidden="true">
+          <span class="chart-dot d1"></span>
+          <span class="chart-dot d2"></span>
+          <span class="chart-dot d3"></span>
+        </span>
+        with as little as &#8358;5,000
+      </h2>
+
+      <p class="investify-subtitle">
+        Investify offers pre-vetted, low-to-medium-risk investment
+        opportunities with returns of up to 35%.
+      </p>
+    </div>
+
+    <div class="cards-grid">
+      <!-- Card 1: Flexible investment options -->
+        <div class="feature-item">
+          <div class="card-visual card-purple">
+            <div class="card-three-images">
+              <img src="https://www.piggyvest.com/_next/static/images/investCard1-bbafcf1c3eefcc6f5ba06acea239e7cf.png" alt="Investment option 1" class="card-stack-img" />
+              <img src="https://www.piggyvest.com/_next/static/images/investCard2-9d6afdf3df90a9ac8825cc66edefb776.png" alt="Investment option 2" class="card-stack-img" />
+              <img src="https://www.piggyvest.com/_next/static/images/investCard3-d83405afb60d0b9df9b463527820db6d.png" alt="Investment option 3" class="card-stack-img" />
+            </div>
+          </div>
+
+          <div class="feature-copy">
+            <h3>Flexible investment options</h3>
+            <p>
+              Choose from a variety of plans designed to fit your financial goals,
+              whether you prefer short-term gains or long-term growth.
+            </p>
+          </div>
+        </div>
+      <!-- Card 2: Competitive returns -->
+    <div class="feature-item">
+      <div class="card-visual card-mint">
+        <img
+          src="https://www.piggyvest.com/_next/static/images/investifyTwo-2c1b79b87509604a07e1badd51d09ea4.svg"
+          alt="Competitive returns up to 35% per annum"
+          class="feature-card-img"
+        />
+      </div>
+
+      <div class="feature-copy">
+        <h3>Competitive returns</h3>
+        <p>
+          Benefit from high-yield investment opportunities that maximise your
+          returns, helping you reach your financial targets faster.
+        </p>
+      </div>
+    </div>
+
+    <!-- Card 3: Expertly curated investments -->
+    <div class="feature-item">
+      <div class="card-visual card-amber">
+        <img
+          src="https://www.piggyvest.com/_next/static/images/investifyThree-985fe110cf5f7b501002842ea5c218e2.png"
+          alt="Expertly curated investment portfolio"
+          class="feature-card-img"
+        />
+      </div>
+
+      <div class="feature-copy">
+        <h3>Expertly curated investments</h3>
+        <p>
+          Invest in carefully selected portfolios managed by experts to
+          optimise your returns with minimal risk.
+        </p>
+      </div>
+    </div>
+</section>
+
+      <!-- SAVER OF THE MONTH -->
+  <section class="saver-section" id="stories">
+    <!-- 1. Yellow rotating image (left, faster) -->
+    <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzE2IiBoZWlnaHQ9IjMxNiIgdmlld0JveD0iMCAwIDMxNiAzMTYiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxwYXRoIGQ9Ik0yMzcuODcxIDI0LjQ3MkMyMzUuODYyIDI1LjI4NjggMjMzLjY4OCAyNi4xOTg1IDIzMS43NzEgMjcuMTkxOEMxOTkuMjI3IDQ0LjA1MzUgMTgyLjgyMSA3OS4yNjc3IDE4OC4zMDkgMTEzLjI4MUMxODguMjcxIDExMy4yNTMgMTg4LjIyMyAxMTMuMjMxIDE4OC4xODUgMTEzLjIwM0MxODcuNDExIDExMi42NzQgMTg2LjYwOCAxMTIuMTg0IDE4NS44MTEgMTExLjcwM0MxODUuNjcyIDExMS42MiAxODUuNTM4IDExMS41MjIgMTg1LjM5MSAxMTEuNDQ0QzE3Ny40MDMgMTA2LjcyNiAxNjguMzEgMTA0LjEwNiAxNTkuMDM0IDEwMy45ODlDMTY4LjIgOTQuODI5OSAxNzQuODY2IDgzLjQyNDkgMTc4LjgxNyA3MS40NDgzQzE3OS40ODYgNjguODk2NyAxODAuMTQ1IDY2LjM0OTkgMTgwLjcyMSA2My42MTk2QzE4MS4yMTEgNjEuMTYwNSAxODEuNzg3IDU4LjQzMDMgMTgyLjAxMSA1NS44OTQ1QzE4Mi4xNjYgNTQuNDkxMSAxODIuMjM5IDUzLjM0NDQgMTgyLjM5NCA1MS45NDFDMTgyLjYyMiA0OS4zOTA5IDE4Mi41ODUgNDYuNzY0MiAxODIuNzE2IDQ0LjA0OTlDMTgyLjQxNiA0MS4zMzIzIDE4Mi4zNzkgMzguNzA1NiAxODEuOTAxIDM2LjA4MDVDMTgxLjYwMSAzMy4zNjI4IDE4MC44NTcgMzAuNjYxMSAxODAuNjUgMjguMTIyQzE3OC44ODYgMjEuMzExOCAxNzYuNTEzIDE1LjAzMTIgMTczLjE3OCA4LjU5MzlMMTcwLjU2MyAzLjU0NzQ3TDE2OS45MzIgMi43NjU5OUMxNjguMDYyIDAuNDIxMyAxNjQuODk2IC0wLjE0Mzc1MyAxNjIuNDYyIDEuMTE3MzRMMjcuNDMwMSA3MS4wODE0QzI0LjgxNzYgNzIuNDM1IDIzLjYzMjEgNzUuMjU0NSAyNC40NTk0IDc4LjEzOTZDMjUuMjc0MiA4MC4xNDkyIDI2LjE4NiA4Mi4zMjMxIDI3LjE3OTMgODQuMjQwMkM0NC4wNDEgMTE2Ljc4NCA3OS4yNTUxIDEzMy4xOSAxMTMuMjY5IDEyNy43MDJDMTEwLjY0MSAxMzEuNTc5IDEwOC41NDcgMTM1Ljc5OCAxMDcuMDIxIDE0MC4yMzdDMTA2Ljg1NyAxNDAuNzAzIDEwNi43MTMgMTQxLjE4MyAxMDYuNTYzIDE0MS42NTRDMTA2LjQxNCAxNDIuMTQ4IDEwNi4yMzYgMTQyLjYzNCAxMDYuMTAyIDE0My4xMzNDMTA0Ljc5OCAxNDcuNjM1IDEwNC4wNjUgMTUyLjI5NCAxMDMuOTg2IDE1Ni45NzJDNzkuMzY0MSAxMzIuODcyIDQxLjEyNDYgMTI1Ljk3MSA4LjU5MDY2IDE0Mi44MjhDNi42NzM1OCAxNDMuODIxIDQuNjc5OTMgMTQ1LjA4MSAyLjg1MDQ5IDE0Ni4yNDNDMC41MTA2NjggMTQ4LjEyMyAtMC4xNDY5MjggMTUxLjExIDEuMjA2NjggMTUzLjcyM0w3MS4xNzA4IDI4OC43NTVDNzIuNDMxOSAyOTEuMTg5IDc1LjM0MzggMjkyLjU1MyA3OC4yMjQxIDI5MS43MTZMNzkuMTkwNSAyOTEuNDQyTDg0LjIzNyAyODguODI3QzkwLjY3NDIgMjg1LjQ5MiA5Ni4yMzQzIDI4MS43MjkgMTAxLjYwMyAyNzcuMTgzQzEwMy4yMzcgMjc1LjIyOCAxMDUuNDAzIDI3My40NSAxMDcuMjE1IDI3MS40MDJDMTA5LjExOSAyNjkuNTMzIDExMC42NjUgMjY3LjQwOSAxMTIuNDc3IDI2NS4zNjJDMTEzLjkzIDI2My4wNTkgMTE1LjQ3NiAyNjAuOTM1IDExNi43NjUgMjU4LjczQzExNy40NDggMjU3LjQ5NCAxMTguMDQ5IDI1Ni41MTUgMTE4LjczMiAyNTUuMjc5QzEyMC4wMTYgMjUzLjA2NCAxMjEuMTE1IDI1MC41MTYgMTIyLjE0MyAyNDguMjE5QzEyMy4yNDcgMjQ1LjY1NiAxMjQuMTc3IDI0My4xOTYgMTI1LjEwMiAyNDAuNzI1QzEyOC43ODIgMjI4LjY2MyAxMjkuOTEzIDIxNS41MDEgMTI3LjcwOCAyMDIuNzMzQzEzNS4zNjIgMjA3Ljk4MSAxNDQuMjk3IDIxMS4xIDE1My41NDQgMjExLjg1MkMxNTMuNjkxIDIxMS44NTkgMTUzLjgzNyAyMTEuODY2IDE1My45ODQgMjExLjg3NEMxNTQuOTM3IDIxMS45NDEgMTU1Ljg4NCAyMTEuOTk4IDE1Ni44MzYgMjEyLjAxN0MxNTYuODgzIDIxMi4wMTcgMTU2LjkzMSAyMTIuMDE2IDE1Ni45NzMgMjEyLjAzQzEzMi44NzMgMjM2LjY1MSAxMjUuOTczIDI3NC44OTEgMTQyLjgzIDMwNy40MjVDMTQzLjgyMyAzMDkuMzQyIDE0NS4wODMgMzExLjMzNiAxNDYuMjQ1IDMxMy4xNjVDMTQ4LjEyNSAzMTUuNTA1IDE1MS4xMTIgMzE2LjE2MyAxNTMuNzI0IDMxNC44MDlMMjg4Ljc1NiAyNDQuODQ1QzI5MS4xOSAyNDMuNTg0IDI5Mi41NTQgMjQwLjY3MiAyOTEuNzE4IDIzNy43OTFMMjkxLjQ0MyAyMzYuODI1TDI4OC44MjkgMjMxLjc3OUMyODUuNDkzIDIyNS4zNDEgMjgxLjczIDIxOS43ODEgMjc3LjE4NCAyMTQuNDEyQzI3NS4yMjkgMjEyLjc3OSAyNzMuNDUxIDIxMC42MTMgMjcxLjQwNCAyMDguODAxQzI2OS41MzUgMjA2Ljg5NiAyNjcuNDExIDIwNS4zNTEgMjY1LjM2NCAyMDMuNTM5QzI2My4wNjEgMjAyLjA4NSAyNjAuOTM3IDIwMC41NCAyNTguNzMxIDE5OS4yNTFDMjU3LjQ5NiAxOTguNTY4IDI1Ni41MTYgMTk3Ljk2NiAyNTUuMjgxIDE5Ny4yODRDMjUzLjA2NiAxOTYgMjUwLjUxNyAxOTQuOSAyNDguMjI2IDE5My44ODJDMjQ1LjY2MyAxOTIuNzc4IDI0My4yMDIgMTkxLjg0OCAyNDAuNzMyIDE5MC45MjNDMjI4LjY2OSAxODcuMjQzIDIxNS41MDcgMTg2LjExMiAyMDIuNzM5IDE4OC4zMTdDMjAyLjc2NyAxODguMjc5IDIwMi43OSAxODguMjMxIDIwMi44MTggMTg4LjE5M0MyMDMuMTQyIDE4Ny43MTUgMjAzLjQ0OCAxODcuMjIzIDIwMy43NTMgMTg2LjczMUMyMDQuMDg2IDE4Ni4yMDEgMjA0LjQzNCAxODUuNjc1IDIwNC43NDggMTg1LjEzMUMyMDQuODk2IDE4NC44ODcgMjA1LjAxNSAxODQuNjM1IDIwNS4xNTggMTg0LjM4MkMyMDUuNTg4IDE4My42MjMgMjA2LjAxMiAxODIuODU1IDIwNi4zOTQgMTgyLjA3M0MyMDYuNDgxIDE4MS44OTYgMjA2LjU1NCAxODEuNzE1IDIwNi42NDIgMTgxLjUzOUMyMDcuMDQ2IDE4MC43MDkgMjA3LjQ0MSAxNzkuODYxIDIwNy44MDcgMTc5LjAwNEMyMDcuOTIyIDE3OC43MTggMjA4LjAzNiAxNzguNDMyIDIwOC4xNSAxNzguMTQ3QzIwOC40NDcgMTc3LjQwOSAyMDguNzQ0IDE3Ni42NzEgMjA5LjAwOCAxNzUuOTE0QzIwOS4xOSAxNzUuMzkxIDIwOS4zNTIgMTc0Ljg1NCAyMDkuNTIgMTc0LjMyNkMyMDkuNjgzIDE3My44MTIgMjA5Ljg1NSAxNzMuMjk0IDIxMC4wMDQgMTcyLjc3NkMyMTAuMjMgMTcxLjk5MSAyMTAuNDE3IDE3MS4yMDMgMjEwLjU5NSAxNzAuNDE5QzIxMC42NjIgMTcwLjEzNCAyMTAuNzQzIDE2OS44NTQgMjEwLjgwNSAxNjkuNTU5QzIxMS4wMSAxNjguNjQzIDIxMS4xNzEgMTY3LjcxMyAyMTEuMzE5IDE2Ni43NzhDMjExLjM0NSAxNjYuNTk4IDIxMS4zODUgMTY2LjQyMiAyMTEuNDExIDE2Ni4yNDJDMjExLjU0IDE2NS4zNjQgMjExLjY0NiAxNjQuNDg3IDIxMS43MjggMTYzLjYxQzIxMS43NTIgMTYzLjMzNSAyMTEuNzk2IDE2My4wNzQgMjExLjgyIDE2Mi43OTlDMjExLjg3MyAxNjIuMTY0IDIxMS45MDYgMTYxLjUxNSAyMTEuOTMgMTYwLjg3MUMyMTEuOTYgMTYwLjMwNyAyMTEuOTk0IDE1OS43NTMgMjEyLjAxIDE1OS4xODRDMjEyLjAwOSAxNTkuMTM3IDIxMi4wMTMgMTU5LjA3NiAyMTIuMDIxIDE1OS4wMjNDMjIxLjE4MSAxNjguMTg5IDIzMi41ODYgMTc0Ljg1NSAyNDQuNTYyIDE3OC44MDZDMjQ3LjExNCAxNzkuNDc0IDI0OS42NjEgMTgwLjEzNCAyNTIuMzkxIDE4MC43MUMyNTQuODUgMTgxLjIgMjU3LjU4IDE4MS43NzYgMjYwLjEyNiAxODEuOTk1QzI2MS41MjkgMTgyLjE1IDI2Mi42NzYgMTgyLjIyMyAyNjQuMDc5IDE4Mi4zNzhDMjY2LjYyOSAxODIuNjA3IDI2OS4yNTYgMTgyLjU2OSAyNzEuOTcgMTgyLjdDMjc0LjY4OCAxODIuNDAxIDI3Ny4zMTUgMTgyLjM2MyAyNzkuOTQgMTgxLjg4NUMyODIuNjUyIDE4MS41NzYgMjg1LjM1OSAxODAuODQxIDI4Ny44OTggMTgwLjYzNEMyOTQuNzA4IDE3OC44NyAzMDAuOTg5IDE3Ni40OTcgMzA3LjQyNiAxNzMuMTYyTDMxMi40NzMgMTcwLjU0N0wzMTMuMjU0IDE2OS45MTZDMzE1LjU5OSAxNjguMDQ2IDMxNi4xNjQgMTY0Ljg4IDMxNC45MDMgMTYyLjQ0NkwyNDQuOTM5IDI3LjQxNDFDMjQzLjU4NSAyNC44MDE2IDI0MC43NjYgMjMuNjE2MSAyMzcuODggMjQuNDQzNUwyMzcuODcxIDI0LjQ3MloiIGZpbGw9IiNGRkMwNDkiLz4KPC9zdmc+Cg==" alt="" aria-hidden="true" class="saver-spin-img saver-yellow" />
+
+    <!-- 3. Third image (top-right edge) -->
+    <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjc2IiBoZWlnaHQ9IjI2MyIgdmlld0JveD0iMCAwIDI3NiAyNjMiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxwYXRoIGQ9Ik0xODIuNTgxIDEuMDQ5NTJDMTgwLjk5NyAyLjEyNjA4IDE3OS4yNzcgMy4zMTM3OSAxNzcuODA0IDQuNTI1NUMxNTIuNzM5IDI1LjE0MTIgMTQ1LjAzNiA1OC42Njg0IDE1Ni4wNzkgODcuMTA4N0MxNDEuMjYyIDgxLjA3NzkgMTIzLjQ0MSA4Mi44NDIyIDEwOS43MjQgOTIuOTY5NEMxMDkuNjYzIDkzLjAxOTQgMTA5LjYwOSA5My4wNjM4IDEwOS41NDMgOTMuMTA3MUMxMDguOTQ2IDkzLjU1MjUgMTA4LjM0OCA5NC4wMTAzIDEwNy43NjcgOTQuNDg4M0MxMDcuNzUzIDk0LjQ5OTQgMTA3Ljc0IDk0LjUxMDUgMTA3LjcyNiA5NC41MjE2QzEwNy43MTMgOTQuNTMyOCAxMDcuNjk5IDk0LjU0MzkgMTA3LjY4NiA5NC41NTVDMTA3LjEwNSA5NS4wMzMgMTA2LjU0IDk1LjUzMTMgMTA1Ljk4OCA5Ni4wMzA4QzEwNS45MjcgOTYuMDgwOCAxMDUuODczIDk2LjEyNTMgMTA1LjgxOCA5Ni4xODJDOTMuMjM1NCAxMDcuNjc1IDg4LjA3MTMgMTI0LjgyNyA5MS4xMjk4IDE0MC41MjlDNjUuMzQ4IDEyNC4yMTIgMzAuOTY0NCAxMjUuMzAyIDUuOTA2NTkgMTQ1LjkxMkM0LjQzMzQgMTQ3LjEyNCAyLjkzNjIyIDE0OC41ODIgMS41NzQxOSAxNDkuOTI4Qy0wLjA5OTM3MzIgMTUxLjk4NSAtMC4xMjEyOTMgMTU0LjY5OSAxLjUyOTUyIDE1Ni43MDZMODcuMDcxNyAyNjAuNzA4Qzg4LjYxNjkgMjYyLjU4NyA5MS4zODkgMjYzLjIzIDkzLjczMDcgMjYxLjk3Mkw5NC41MTA5IDI2MS41NTdMOTguMzk2NiAyNTguMzYxQzEwMy4zNTcgMjU0LjI4MSAxMDcuNDcyIDI1MC4wMDEgMTExLjI3OSAyNDUuMDY5QzExMi4zMzcgMjQzLjA3NyAxMTMuODgyIDI0MS4xMjcgMTE1LjA2OCAyMzkuMDI5QzExNi4zNzMgMjM3LjA2MSAxMTcuMzIgMjM0LjkzNCAxMTguNTEzIDIzMi44MzFDMTE5LjM0OSAyMzAuNTY5IDEyMC4yOTUgMjI4LjQ0MiAxMjAuOTk2IDIyNi4yOTFDMTIxLjM2MSAyMjUuMDk2IDEyMS42OTcgMjI0LjE0IDEyMi4wNjIgMjIyLjk0NUMxMjIuNzYyIDIyMC43OTQgMTIzLjI0NiAyMTguMzc5IDEyMy43MDcgMjE2LjE5OEMxMjQuMTkxIDIxMy43ODQgMTI0LjUzNCAyMTEuNDc0IDEyNC44OSAyMDkuMTY1QzEyNS44NDggMTk4LjA0MyAxMjQuMzg3IDE4Ni40MzIgMTIwLjEyNyAxNzUuNzg1QzEzNS4wNjIgMTgxLjk0NSAxNTIuNzk1IDE4MC4wNiAxNjYuNTAzIDE2OS45MDdDMTY2LjU1IDE2OS44NjggMTY2LjU5NyAxNjkuODMgMTY2LjY1IDE2OS43OTdDMTY3LjI1MyAxNjkuMzQ2IDE2Ny44NTggMTY4Ljg4MyAxNjguNDQ2IDE2OC40QzE2OC40NTkgMTY4LjM4OCAxNjguNDczIDE2OC4zNzcgMTY4LjQ4NyAxNjguMzY2QzE2OC41IDE2OC4zNTUgMTY4LjUxNCAxNjguMzQ0IDE2OC41MjcgMTY4LjMzM0MxNjkuMTE1IDE2Ny44NDkgMTY5LjY3OSAxNjcuMzUxIDE3MC4yNDUgMTY2Ljg0QzE3MC4yOTIgMTY2LjgwMSAxNzAuMzQgMTY2Ljc2MyAxNzAuMzgyIDE2Ni43MTdDMTgyLjk4OSAxNTUuMjI2IDE4OC4yNiAxMzguMTkgMTg1LjA5NyAxMjIuMzQ3QzE5NC43MjcgMTI4LjU4OCAyMDUuODMzIDEzMi4yNTUgMjE2LjkzIDEzMy40NjFDMjE5LjI1OCAxMzMuNTYzIDIyMS41OTcgMTMzLjY2NiAyMjQuMDYgMTMzLjY1OEMyMjYuMjgyIDEzMy42MzIgMjI4Ljc0NCAxMzMuNjIzIDIzMC45OTcgMTMzLjM0NUMyMzIuMjQgMTMzLjIxNyAyMzMuMjQzIDEzMy4wNzIgMjM0LjQ4NiAxMzIuOTQ1QzIzNi43MzIgMTMyLjY3MiAyMzkuMDAyIDEzMi4xNTQgMjQxLjM4MyAxMzEuNzdDMjQzLjY3NiAxMzEuMDA1IDI0NS45NDYgMTMwLjQ4NyAyNDguMTI5IDEyOS41ODZDMjUwLjQyMyAxMjguODIxIDI1Mi42MzUgMTI3LjY4MiAyNTQuNzkzIDEyNy4wMjhDMjYwLjM2NyAxMjQuMjQ1IDI2NS4zNjEgMTIxLjAzMiAyNzAuMzIxIDExNi45NTNMMjc0LjIwNyAxMTMuNzU3TDI3NC43NjUgMTEzLjA3MUMyNzYuNDQ0IDExMS4wMjIgMjc2LjM1NCAxMDguMTcyIDI3NC44MDkgMTA2LjI5M0wxODkuMjY3IDIuMjkxMjZDMTg3LjYxNiAwLjI4NDIwMiAxODQuOTU1IC0wLjIyMzYwMiAxODIuNjA4IDEuMDI3MzFMMTgyLjU4MSAxLjA0OTUyWiIgZmlsbD0iI0ZGNkVBMSIvPgo8L3N2Zz4K" alt="" aria-hidden="true" class="saver-spin-img saver-pink" />
+    <!-- 2. Pink rotating image (bottom-right, slower) -->
+    <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTUwIiBoZWlnaHQ9IjE1MCIgdmlld0JveD0iMCAwIDE1MCAxNTAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+Cjxmb3JlaWduT2JqZWN0IHg9Ii00IiB5PSItNCIgd2lkdGg9IjE1OCIgaGVpZ2h0PSIxNTgiPjxkaXYgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGh0bWwiIHN0eWxlPSJiYWNrZHJvcC1maWx0ZXI6Ymx1cigycHgpO2NsaXAtcGF0aDp1cmwoI2JnYmx1cl8wXzEzNjVfODU1X2NsaXBfcGF0aCk7aGVpZ2h0OjEwMCU7d2lkdGg6MTAwJSI+PC9kaXY+PC9mb3JlaWduT2JqZWN0PjxwYXRoIGRhdGEtZmlnbWEtYmctYmx1ci1yYWRpdXM9IjQiIGQ9Ik0xNTAgNzQuOTU1MkMxNDkuOTIxIDYzLjAzMzQgMTQwLjU4MSA1My4zMzQ3IDEyOC44MTcgNTIuNzAyNkMxMzIuNjIgNDguNDY3IDEzNC41NDMgNDMuMTI1MSAxMzQuNTQzIDM3Ljc2NzRDMTM0LjQ4NSAzMi4wODgzIDEzMi4zNjIgMjYuMjkzMyAxMjguMDA2IDIxLjkzNjZDMTE5LjUxOSAxMy41NjAyIDEwNi4wNTggMTMuMzA3MyA5Ny4yOTIyIDIxLjE4MzJDOTYuOTg2NiAxNS40OTg5IDk0LjU2ODYgMTAuMzYyNCA5MC43ODA4IDYuNTY5MzhDODYuNzI0MyAyLjU5MTkzIDgxLjEyNDIgMCA3NC45NjA1IDBDNjMuMDM4NyAwLjA3OTAyMjIgNTMuMzQgOS40MTk0NSA1Mi43MDc4IDIxLjE4MzJDNDguNDcyMyAxNy4zNzk2IDQzLjEzMDQgMTUuNDU2NyAzNy43NzI3IDE1LjQ1NjdDMzIuMDkzNiAxNS41MTQ3IDI2LjI5ODYgMTcuNjM3OCAyMS45MzY2IDIxLjk5NDVDMTMuNTYwMiAzMC40ODE1IDEzLjMwNzQgNDMuOTQxNiAyMS4xODMzIDUyLjcwNzhDOS40MTk0OSA1My4zNCAwLjA3OTAyMjIgNjMuMDMzNCAwIDc0Ljk2MDVDMCA4MS4xMjQyIDIuNTk3MjUgODYuNzI0MyA2LjU2OTQzIDkwLjc4MDdDMTAuMzU3MiA5NC41Njg1IDE1LjQ5ODkgOTYuOTg2NiAyMS4xODMzIDk3LjI5MjJDMTMuMzEyNyAxMDYuMDU4IDEzLjU2MDIgMTE5LjUxOCAyMS45MzY2IDEyOC4wMDVDMjYuMjk4NiAxMzIuMzY4IDMyLjA4ODMgMTM0LjQ5MSAzNy43Njc0IDEzNC41NDNDNDMuMTI1MSAxMzQuNTQzIDQ4LjQ2NyAxMzIuNjE1IDUyLjcwMjYgMTI4LjgxN0M1My4zMzQ4IDE0MC41ODEgNjMuMDI4MSAxNDkuOTIxIDc0Ljk1NTIgMTUwQzgxLjExOSAxNTAgODYuNzE5IDE0Ny40MDMgOTAuNzc1NSAxNDMuNDMxQzk0LjU2MzMgMTM5LjY0MyA5Ni45ODE0IDEzNC41MDEgOTcuMjg2OSAxMjguODE3QzEwNi4wNTMgMTM2LjY5MyAxMTkuNTEzIDEzNi40NCAxMjggMTI4LjA2M0MxMzIuMzYyIDEyMy43MDEgMTM0LjQ4NSAxMTcuOTEyIDEzNC41MzggMTEyLjIzM0MxMzQuNTM4IDEwNi44NzUgMTMyLjYxIDEwMS41MzMgMTI4LjgxMSA5Ny4yOTc0QzEzNC40OTYgOTYuOTkxOSAxMzkuNjM4IDk0LjU3MzggMTQzLjQyNSA5MC43ODZDMTQ3LjQwMyA4Ni43Mjk1IDE0OS45OTUgODEuMTI5NSAxNDkuOTk1IDc0Ljk2NThMMTUwIDc0Ljk1NTJaIiBmaWxsPSIjNEVBQUY1Ii8+CjxkZWZzPgo8Y2xpcFBhdGggaWQ9ImJnYmx1cl8wXzEzNjVfODU1X2NsaXBfcGF0aCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNCA0KSI+PHBhdGggZD0iTTE1MCA3NC45NTUyQzE0OS45MjEgNjMuMDMzNCAxNDAuNTgxIDUzLjMzNDcgMTI4LjgxNyA1Mi43MDI2QzEzMi42MiA0OC40NjcgMTM0LjU0MyA0My4xMjUxIDEzNC41NDMgMzcuNzY3NEMxMzQuNDg1IDMyLjA4ODMgMTMyLjM2MiAyNi4yOTMzIDEyOC4wMDYgMjEuOTM2NkMxMTkuNTE5IDEzLjU2MDIgMTA2LjA1OCAxMy4zMDczIDk3LjI5MjIgMjEuMTgzMkM5Ni45ODY2IDE1LjQ5ODkgOTQuNTY4NiAxMC4zNjI0IDkwLjc4MDggNi41NjkzOEM4Ni43MjQzIDIuNTkxOTMgODEuMTI0MiAwIDc0Ljk2MDUgMEM2My4wMzg3IDAuMDc5MDIyMiA1My4zNCA5LjQxOTQ1IDUyLjcwNzggMjEuMTgzMkM0OC40NzIzIDE3LjM3OTYgNDMuMTMwNCAxNS40NTY3IDM3Ljc3MjcgMTUuNDU2N0MzMi4wOTM2IDE1LjUxNDcgMjYuMjk4NiAxNy42Mzc4IDIxLjkzNjYgMjEuOTk0NUMxMy41NjAyIDMwLjQ4MTUgMTMuMzA3NCA0My45NDE2IDIxLjE4MzMgNTIuNzA3OEM5LjQxOTQ5IDUzLjM0IDAuMDc5MDIyMiA2My4wMzM0IDAgNzQuOTYwNUMwIDgxLjEyNDIgMi41OTcyNSA4Ni43MjQzIDYuNTY5NDMgOTAuNzgwN0MxMC4zNTcyIDk0LjU2ODUgMTUuNDk4OSA5Ni45ODY2IDIxLjE4MzMgOTcuMjkyMkMxMy4zMTI3IDEwNi4wNTggMTMuNTYwMiAxMTkuNTE4IDIxLjkzNjYgMTI4LjAwNUMyNi4yOTg2IDEzMi4zNjggMzIuMDg4MyAxMzQuNDkxIDM3Ljc2NzQgMTM0LjU0M0M0My4xMjUxIDEzNC41NDMgNDguNDY3IDEzMi42MTUgNTIuNzAyNiAxMjguODE3QzUzLjMzNDggMTQwLjU4MSA2My4wMjgxIDE0OS45MjEgNzQuOTU1MiAxNTBDODEuMTE5IDE1MCA4Ni43MTkgMTQ3LjQwMyA5MC43NzU1IDE0My40MzFDOTQuNTYzMyAxMzkuNjQzIDk2Ljk4MTQgMTM0LjUwMSA5Ny4yODY5IDEyOC44MTdDMTA2LjA1MyAxMzYuNjkzIDExOS41MTMgMTM2LjQ0IDEyOCAxMjguMDYzQzEzMi4zNjIgMTIzLjcwMSAxMzQuNDg1IDExNy45MTIgMTM0LjUzOCAxMTIuMjMzQzEzNC41MzggMTA2Ljg3NSAxMzIuNjEgMTAxLjUzMyAxMjguODExIDk3LjI5NzRDMTM0LjQ5NiA5Ni45OTE5IDEzOS42MzggOTQuNTczOCAxNDMuNDI1IDkwLjc4NkMxNDcuNDAzIDg2LjcyOTUgMTQ5Ljk5NSA4MS4xMjk1IDE0OS45OTUgNzQuOTY1OEwxNTAgNzQuOTU1MloiLz4KPC9jbGlwUGF0aD48L2RlZnM+Cjwvc3ZnPgo=" alt="" aria-hidden="true" class="saver-corner-img" />
+
+
+    <div class="container saver-content">
+      <div class="video-wrapper">
+        <iframe width="560" height="315" 
+        src="https://www.youtube.com/embed/5MJVj5h4uoU?si=-_7uhJs-XcnalC-E" 
+        title="YouTube video player" frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+      </iframe>
+  
+      </div>
+
+      <div class="saver-copy">
+        <h2>Meet our <br> Saver of the Month</h2>
+        <p>
+          Every month, we put the spotlight on one saver. We ask them about their
+          savings culture and how Piggyvest has helped them achieve their goals.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- OPENHOUSE SECTION -->
+    <section class="openhouse-section" id="openhouse">
+      <div class="openhouse-outer-frame">
+        <div class="openhouse-card">
+          <!-- Left: Your OpenHouse image slot -->
+          <div class="openhouse-media">
+            <img
+              src="https://www.piggyvest.com/_next/static/images/cardBox1-63bf46c5c25194bf3fae4881ad465165.avif"
+              alt="Piggyvest OpenHouse community event"
+              class="openhouse-img"
+            />
+          </div>
+
+          <!-- Right: Content -->
+          <div class="openhouse-content">
+            <h2 class="openhouse-title">
+              Piggyvest OpenH<span class="speech-o" aria-hidden="true">o</span>use
+            </h2>
+            <p class="openhouse-text">
+              Piggyvest OpenHouse is an annual community town-hall where we connect
+              with our users, share product updates, answer questions, play games,
+              and receive real-time feedback on our products.
+            </p>
+            <a href="#" class="openhouse-btn">
+              Learn More <span class="openhouse-arrow">&rarr;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section class="testimonials-section" id="testimonials">
+      <div class="testimonials-container">
+        <h2 class="testimonials-heading">
+          Join over 6 million people who<br />
+          save and invest with us
+        </h2>
+
+        <div class="testimonials-grid">
+          <!-- 1. Ezinne B -->
+          <div class="testimonial-card">
+            <img src="assets/imgi_47_img725396eb22 (1).jpeg" alt="Ezinne B" class="testimonial-avatar" />
+            <p class="testimonial-quote">
+              Hi lovelies, my name is Ezinne, I came to know about piggy vest from a
+              very close friend of mine, wh...
+            </p>
+            <span class="testimonial-author">&mdash; Ezinne B</span>
+          </div>
+
+          <!-- 2. Faousiyah A -->
+          <div class="testimonial-card">
+            <img src="assets/imgi_48_img6ef4f48b4b.jpeg" alt="Faousiyah A" class="testimonial-avatar" />
+            <p class="testimonial-quote">
+              They help me to have extra savings apart from my bank account and it's
+              easy and trusted
+            </p>
+            <span class="testimonial-author">&mdash; Faousiyah A</span>
+          </div>
+
+          <!-- 3. Christianah I -->
+          <div class="testimonial-card">
+            <img src="assets/imgi_97_smallpic13f003ce44.jpeg" alt="Christianah I" class="testimonial-avatar" />
+            <p class="testimonial-quote">
+              I saw the Piggyvest advertisement on BBNaija show 2022 and checked the
+              website. I was looking for so...
+            </p>
+            <span class="testimonial-author">&mdash; Christianah I</span>
+          </div>
+
+          <!-- 4. Ogbonna M (Centered on second row) -->
+          <div class="testimonial-card testimonial-card-center">
+            <img src="assets/imgi_50_img5d2175e88f.jpeg" alt="Ogbonna M" class="testimonial-avatar" />
+            <p class="testimonial-quote">
+              Piggy vest has helped me learn how to save money and they also give an
+              interest per annum
+            </p>
+            <span class="testimonial-author">&mdash; Ogbonna M</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <!-- AS FEATURED IN & DOWNLOAD CTA -->
+    <section class="download-section">
+      <!-- Left decorative green flower image -->
+      <img
+        src=""
+        alt=""
+        aria-hidden="true"
+        class="download-decor download-flower-left"
+      />
+
+      <!-- Right decorative pink shapes image -->
+      <img
+        src=""
+        alt=""
+        aria-hidden="true"
+        class="download-decor download-pink-right"
+      />
+
+      <div class="container download-inner">
+        <div class="featured-box">
+          <span class="featured-title">As featured in</span>
+          <div class="featured-logos">
+            <img src="assets/imgi_51_tclogo_2x_e3771e8b17 (1).png" alt="TechCabal" class="featured-logo-img" />
+            <img src="assets/imgi_52_output_9290be116f (1).png" alt="CNBC" class="featured-logo-img" />
+            <img src="assets/imgi_53_brand1_b2a9805fff (1).png" alt="TechCrunch" class="featured-logo-img" />
+            <img src="assets/imgi_54_pym-removebg-preview (1).svg" alt="PYMNTS" class="featured-logo-img" />
+            <img src="assets/imgi_55_fast (1).svg" alt="Fast Company" class="featured-logo-img" />
+            <img src="assets/imgi_56_cio (1).svg" alt="CIO" class="featured-logo-img" />
+          </div>
+        </div>
+
+        <div class="download-content">
+          <img
+            src="assets/imgi_58_default (1).webp"
+            alt="Piggyvest App Icon"
+            class="app-icon"
+          />
+          <h2>Download<br />Piggyvest today.</h2>
+          <div class="download-buttons">
+            <a href="#" class="btn-store btn-iphone">
+              <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzgiIGhlaWdodD0iNDYiIHZpZXdCb3g9IjAgMCAzOCA0NiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTI1LjUwOTkgNy4zNzU1NUMyNy4wNjU5IDUuNDA1MjUgMjguMTM5MSAyLjcyMDA2IDI3LjgzNzQgMEMyNS41ODMyIDAuMTA0NjE4IDIyLjc2NDQgMS41Nzc5OCAyMS4xMzk1IDMuNTA0NjlDMTkuNzA0MiA1LjIwNDczIDE4LjQxNTUgNy45OTAxNyAxOC43NTE3IDEwLjYwNTZDMjEuMjg2IDEwLjc5NzQgMjMuODg1IDkuMzE1MzMgMjUuNTA5OSA3LjM3NTU1WiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZD0iTTMxLjIxNjUgMjQuNDYzMkMzMS4xNjA1IDE4LjY1MjYgMzUuOTE4OSAxNS44MjM2IDM2LjEzODcgMTUuNjkyOEMzMy40NDQ5IDExLjcxNzMgMjkuMjY4NCAxMS4xNzY4IDI3Ljc5ODYgMTEuMTMzMkMyNC4yOTQ1IDEwLjc2MjcgMjAuODkzOCAxMy4yNjA0IDE5LjEwOTQgMTMuMjYwNEMxNy4yODYzIDEzLjI2MDQgMTQuNTMyMSAxMS4xNzI0IDExLjU3MTEgMTEuMjMzNUM3Ljc1MjMgMTEuMjk0NSA0LjE4MzUzIDEzLjUzMDcgMi4yMjY3NCAxNi45OTYxQy0xLjgwNzUyIDI0LjA3MDkgMS4yMDA5MyAzNC40NjI5IDUuMDcxNDEgNDAuMTgyQzcuMDEwOTYgNDIuOTgwNiA5LjI2OTQ2IDQ2LjExMDQgMTIuMjMwNSA0NS45OTdDMTUuMTI2OSA0NS44NzUgMTYuMjA4NyA0NC4xMzEzIDE5LjcwNDIgNDQuMTMxM0MyMy4xNjk2IDQ0LjEzMTMgMjQuMTg2OCA0NS45OTcgMjcuMjA4MSA0NS45MjczQzMwLjMxNTcgNDUuODc1IDMyLjI3MjUgNDMuMTE1NyAzNC4xMzg4IDQwLjI4NjZDMzYuMzgwMSAzNy4wNzg0IDM3LjI3NjYgMzMuOTE4IDM3LjMxMSAzMy43NTY4QzM3LjIzNzggMzMuNzMwNiAzMS4yNzY5IDMxLjQyOSAzMS4yMTY1IDI0LjQ2MzJaIiBmaWxsPSJ3aGl0ZSIvPgo8L3N2Zz4K" alt="Apple logo" class="store-logo-img" />
+              Get on iPhone
+            </a>
+            <a href="#" class="btn-store btn-android">
+              <img src="assets/imgi_16_google-icon (2).svg" alt="Google Play logo" class="store-logo-img" />
+              Get on Android
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    </main>
+
+    <!-- FOOTER -->
+  <footer class="footer" id="resources">
+    <div class="container">
+      <div class="footer-links">
+        <div class="footer-brand">
+          <img
+            src="https://storage.googleapis.com/new-abeg-avatar-dev/piggyvest-cms-staging/white_logo_c3427147fd/white_logo_c3427147fd.svg"
+            alt="Piggyvest"
+            class="footer-logo"
+          />
+          <p class="footer-tagline">
+            The better way to<br />save and invest.
+          </p>
+          <div class="compliance-card">
+            <img
+              src="assets/imgi_16_google-icon (2).svg"
+              alt="NDPR Audit Compliant Badge"
+              class="compliance-badge-img"
+            />
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Products</h4>
+          <a href="#">Flex Naira</a>
+          <a href="#">Flex Dollar</a>
+          <a href="#">HouseMoney</a>
+          <a href="#">Investify</a>
+          <a href="#">PiggyBank</a>
+          <a href="#">SafeLock</a>
+          <a href="#">Target Savings</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <a href="#">Blog</a>
+          <a href="#">Grownups</a>
+          <a href="#">Newsletter</a>
+          <a href="#">Piggyvest Savings Report</a>
+          <a href="#">Press</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="#">About</a>
+          <a href="#">Careers</a>
+          <a href="#">FAQs</a>
+          <a href="#">Blog</a>
+          <a href="#">Resources</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <a href="#">IMS Policy</a>
+          <a href="#">Privacy</a>
+          <a href="#">Security</a>
+          <a href="#">Terms</a>
+          <a href="#">Report a Vulnerability</a>
+        </div>
+
+        <div class="footer-contact">
+          <div class="socials">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Instagram">&#9678;</a>
+            <a href="#" aria-label="X">&#120143;</a>
+            <a href="#" aria-label="TikTok">&#9835;</a>
+            <a href="#" aria-label="YouTube">&#9654;</a>
+          </div>
+          <p>
+            Tesmot house, Abdulrahman<br />
+            Okene close, Victoria Island,<br />
+            Lagos, Nigeria.
+          </p>
+          <a href="mailto:contact@piggyvest.com">contact@piggyvest.com</a>
+          <a href="tel:+2347009339339">+234 700 933 9339</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
