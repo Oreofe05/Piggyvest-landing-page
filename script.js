@@ -43,3 +43,29 @@ document.addEventListener("DOMContentLoaded", () => {
   
     elements.forEach((el) => observer.observe(el));
   });
+
+  document.addEventListener("DOMContentLoaded", () => {
+    const menuBtn = document.querySelector(".menu-btn");
+    const closeBtn = document.querySelector(".mobile-close-btn");
+    const menu = document.querySelector(".menu");
+  
+    if (menuBtn && menu) {
+      const setMenuState = (open) => {
+        menu.classList.toggle("open", open);
+        menuBtn.setAttribute("aria-expanded", String(open));
+        document.body.style.overflow = open ? "hidden" : "";
+      };
+  
+      menuBtn.addEventListener("click", () => {
+        setMenuState(!menu.classList.contains("open"));
+      });
+  
+      if (closeBtn) {
+        closeBtn.addEventListener("click", () => setMenuState(false));
+      }
+  
+      menu.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => setMenuState(false));
+      });
+    }
+  });
